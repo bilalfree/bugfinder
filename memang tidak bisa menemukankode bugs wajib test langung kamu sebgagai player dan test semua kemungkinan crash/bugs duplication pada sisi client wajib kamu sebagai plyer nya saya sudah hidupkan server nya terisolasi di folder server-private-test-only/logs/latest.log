@@ -1,0 +1,34 @@
+[21:36:54] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.0.2+1-LTS; Microsoft Microsoft-15804669) on Linux 6.8.0-1070-azure (amd64)
+[21:36:54] [ServerMain/INFO]: [bootstrap] Loading Paper 26.4-67-main@b22115c (2026-12-13T15:34:53Z) for Minecraft 26.4
+[21:36:55] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:36:55] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[21:37:04] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:37:05] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21:37:07] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 2,365.7ms
+[21:37:11] [Worker-Main-1/INFO]: Loaded 1919 advancements
+[21:37:12] [Server thread/INFO]: Starting minecraft server version 26.4
+[21:37:12] [Server thread/INFO]: Loading properties
+[21:37:12] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[21:37:12] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[21:37:12] [Server thread/INFO]: This server is running Paper version 26.4-67-main@b22115c (2026-12-13T15:34:53Z) (Implementing API version 26.4.build.67-alpha)
+[21:37:13] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:37:13] [Server thread/INFO]: Default game type: SURVIVAL
+[21:37:13] [Server thread/INFO]: Starting Minecraft server on *:25565
+[21:37:13] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[21:37:13] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[21:37:13] [Server thread/INFO]: Preparing level "world"
+[21:37:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[21:37:14] [Server thread/INFO]: Prepared spawn area in 2 ms
+[21:37:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[21:37:14] [Server thread/INFO]: Prepared spawn area in 0 ms
+[21:37:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[21:37:14] [Server thread/INFO]: Prepared spawn area in 1 ms
+[21:37:14] [Server thread/INFO]: Done preparing level "world" (0.928s)
+[21:37:15] [Server thread/INFO]: [spark] Starting background profiler...
+[21:37:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:37:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:37:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:37:15] [Server thread/INFO]: Running delayed init tasks
+[21:37:15] [Server thread/INFO]: Done (22.466s)! For help, type "help"
+[21:37:16] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 3 builds behind ***
+[21:37:16] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
